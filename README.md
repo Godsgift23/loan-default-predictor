@@ -37,4 +37,4 @@ pip install -r requirements.txt
 python train.py
 streamlit run app.py
 ```
-
+https://loan-default-predictor-mbvpecpm2opkqb6h3jrtww.streamlit.app/
